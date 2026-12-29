@@ -1,0 +1,6 @@
+{
+  "name": "SAM Club",
+  "description": "SAM and Research — Official Science, Astronomy, and Mathematics Members Portal for Ramanathapuram District Model School (RDGMS), Muthupettai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
